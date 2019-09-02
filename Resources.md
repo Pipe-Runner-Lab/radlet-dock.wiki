@@ -1,0 +1,1 @@
+[Waterline Guide](https://sailsjs.com/documentation/concepts/models-and-orm)
