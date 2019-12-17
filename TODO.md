@@ -1,0 +1,2 @@
+- [ ] HTTP Adapter Interface
+  - [ ] Discovery mechanism
