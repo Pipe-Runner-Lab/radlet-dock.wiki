@@ -1,4 +1,3 @@
-# NodeJS
-1. [Waterline](https://github.com/balderdashy/waterline)
-2. [Waterline sqlite3 adapter](https://github.com/waterlinejs/sqlite3-adapter)
-3. [Express](https://expressjs.com/)
+# C++
+1. [Crow](https://github.com/ipkn/crow)
+2. [SQLite3pp](https://github.com/iwongu/sqlite3pp)
