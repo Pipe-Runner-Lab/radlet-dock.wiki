@@ -2,3 +2,4 @@
 * [CMake style guide](https://community.kde.org/Policies/CMake_Coding_Style)
 * [Mozilla Things Description](https://iot.mozilla.org/wot/)
 * [CMake guide](https://medium.com/@onur.dundar1/cmake-tutorial-585dd180109b)
+* [Protocol Buffer Tutorial](https://developers.google.com/protocol-buffers/docs/cpptutorial)
