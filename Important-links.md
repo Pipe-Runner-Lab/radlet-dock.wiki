@@ -8,5 +8,6 @@ https://cmake.org/examples/
 https://stackoverflow.com/questions/31969547/what-is-the-difference-between-include-directories-and-target-include-directorie
 
 # Networking
-https://www.javatpoint.com/computer-network-transport-layer-protocols
+https://www.javatpoint.com/computer-network-transport-layer-protocols  
 https://stackoverflow.com/questions/44273599/udp-communication-using-c-boost-asio
+![](https://nicolaswindpassinger.com/wp-content/uploads/2018/11/The-OSI-model-and-TCP-IP-model-compared.jpg)
