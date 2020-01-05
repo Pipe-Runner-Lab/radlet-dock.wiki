@@ -10,7 +10,8 @@ https://stackoverflow.com/questions/31969547/what-is-the-difference-between-incl
 # Networking
 https://www.javatpoint.com/computer-network-transport-layer-protocols  
 https://stackoverflow.com/questions/44273599/udp-communication-using-c-boost-asio
-![](https://nicolaswindpassinger.com/wp-content/uploads/2018/11/The-OSI-model-and-TCP-IP-model-compared.jpg)
+![](https://nicolaswindpassinger.com/wp-content/uploads/2018/11/The-OSI-model-and-TCP-IP-model-compared.jpg)  
+https://www.boost.org/doc/libs/1_72_0/doc/html/boost_asio/tutorial/tutdaytime4.html
 
 # Error handling
 https://theboostcpplibraries.com/error-handling
