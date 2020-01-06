@@ -1,6 +1,9 @@
 # Libuv vs Asio
 https://stackoverflow.com/questions/11423426/how-does-libuv-compare-to-boost-asio
 
+## Asio - io_service
+https://www.gamedev.net/blogs/entry/2249317-a-guide-to-getting-started-with-boostasio/
+
 # CMake
 https://stackoverflow.com/questions/20824194/cmake-with-google-protocol-buffers
 https://stackoverflow.com/questions/19343018/cmake-and-findprotobuf/19344317#19344317
