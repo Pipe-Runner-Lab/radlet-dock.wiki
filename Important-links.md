@@ -4,6 +4,9 @@ https://stackoverflow.com/questions/11423426/how-does-libuv-compare-to-boost-asi
 ## Asio - io_service
 https://www.gamedev.net/blogs/entry/2249317-a-guide-to-getting-started-with-boostasio/
 
+#### Shared / Weak ptr and mixin
+https://wiki.inkscape.org/wiki/index.php/Boost_shared_pointers
+
 # CMake
 https://stackoverflow.com/questions/20824194/cmake-with-google-protocol-buffers
 https://stackoverflow.com/questions/19343018/cmake-and-findprotobuf/19344317#19344317
