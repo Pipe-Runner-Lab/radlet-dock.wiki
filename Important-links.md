@@ -23,6 +23,7 @@ https://medium.com/learn-with-the-lean-programmer/osi-model-layers-explained-ee1
 ## UDP implementation
 https://www.boost.org/doc/libs/1_61_0/doc/html/boost_asio/tutorial/tutdaytime6.html
 https://www.boost.org/doc/libs/1_39_0/doc/html/boost_asio/example/multicast/receiver.cpp
+https://www.tldp.org/HOWTO/Multicast-HOWTO-2.html
 
 # Error handling
 https://theboostcpplibraries.com/error-handling
