@@ -7,6 +7,9 @@ https://www.gamedev.net/blogs/entry/2249317-a-guide-to-getting-started-with-boos
 #### Asio - io_service - post vs dispatch
 http://thisthread.blogspot.jp/2011/06/to-post-or-to-dispatch.html
 
+#### Strand
+http://www.crazygaze.com/blog/2016/03/17/how-strands-work-and-why-you-should-use-them/
+
 #### Shared / Weak ptr and mixin
 https://wiki.inkscape.org/wiki/index.php/Boost_shared_pointers
 
