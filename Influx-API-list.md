@@ -1,0 +1,1 @@
+* record_data( device_id, device_data_id, device_data, timestamp )
