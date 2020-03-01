@@ -40,3 +40,4 @@ https://github.com/Celtoys/Remotery
 # RPI setup
 https://desertbot.io/blog/headless-raspberry-pi-3-bplus-ssh-wifi-setup
 https://www.raspberrypi.org/downloads/raspbian/
+**raspi-config** command for basic network / password and auto-login configurations
