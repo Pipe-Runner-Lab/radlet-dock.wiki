@@ -45,3 +45,4 @@ https://dev.to/rohansawant/installing-docker-and-docker-compose-on-the-raspberry
 
 # RXCPP
 https://github.com/kirkshoop/norawthread
+https://www.youtube.com/watch?v=_YljMM3y0qE
