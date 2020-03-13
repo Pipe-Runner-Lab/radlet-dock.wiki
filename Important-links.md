@@ -42,3 +42,6 @@ https://desertbot.io/blog/headless-raspberry-pi-3-bplus-ssh-wifi-setup
 https://www.raspberrypi.org/downloads/raspbian/  
 **raspi-config** command for basic network / password and auto-login configurations  
 https://dev.to/rohansawant/installing-docker-and-docker-compose-on-the-raspberry-pi-in-5-simple-steps-3mgl
+
+# RXCPP
+https://github.com/kirkshoop/norawthread
